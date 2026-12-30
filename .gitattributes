@@ -1,0 +1,25 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# LabVIEW files
+*.vi binary
+*.vit binary
+*.ctl binary
+*.mnu binary
+*.llb binary
+*.rtm binary
+*.bin3 binary
+
+# VIPM files
+*.vip binary
+*.vipb binary
+
+# OGPB files
+*.ogpb text
+*.ogpb2 text
+
+# --------------------------
+# Force GitHub to recognize all LabVIEW VIs and controls as programming language code
+*.vi linguist-language=LabVIEW
+*.vit linguist-language=LabVIEW
+*.ctl linguist-language=LabVIEW
